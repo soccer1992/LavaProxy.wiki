@@ -1,7 +1,7 @@
 First thing, is FOLLOW the way the packages work
 
 
-Main packets package: ca.soccer1992.lavaproxy.packets
+Main packets package: [ca.soccer1992.lavaproxy.packets](https://github.com/soccer1992/LavaProxy/tree/master/src/main/java/ca/soccer1992/lavaproxy/packets)
 
 if a packet goes from server -> CLIENT, use CLIENT package
 otherwise if it goes from the client to the SERVER, use SERVER package
