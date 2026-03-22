@@ -6,9 +6,9 @@ Main packets package: [ca.soccer1992.lavaproxy.packets](https://github.com/socce
 if a packet goes from server -> CLIENT, use CLIENT package
 otherwise if it goes from the client to the SERVER, use SERVER package
 
-Now, heres how make your packet.
-We'd recommend copy pasting a packet already made as a starting point
-look at the packet on the minecraft wiki to find the Packet ID, and arguments.
+Now, heres how make your packet:
+We'd recommend copy pasting a packet already made as a starting point.
+Look at the packet on the [Minecraft Wiki](https://minecraft.wiki/w/Java_Edition_protocol/Packets#) to find the Packet ID, and arguments.
 Reimplement that in the packet class you copied.
 
 Next part: Making the packet be handled
